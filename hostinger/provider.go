@@ -26,11 +26,15 @@ func Provider() *schema.Provider {
 			"hostinger_vps_firewall":            resourceHostingerVPSFirewall(),
 			"hostinger_vps_firewall_activation": resourceHostingerVPSFirewallActivation(),
 			"hostinger_dns_record":              resourceHostingerDNSRecord(),
+			"hostinger_gpu_instance":            resourceHostingerGPUInstance(),
 		},
 		DataSourcesMap: map[string]*schema.Resource{
-			"hostinger_vps_templates":    dataSourceHostingerVPSTemplates(),
-			"hostinger_vps_data_centers": dataSourceHostingerVPSDataCenters(),
-			"hostinger_vps_plans":        dataSourceHostingerVPSPlans(),
+			"hostinger_vps_templates":      dataSourceHostingerVPSTemplates(),
+			"hostinger_vps_data_centers":   dataSourceHostingerVPSDataCenters(),
+			"hostinger_vps_plans":          dataSourceHostingerVPSPlans(),
+			"hostinger_gpu_pools":          dataSourceHostingerGPUPools(),
+			"hostinger_gpu_instance_types": dataSourceHostingerGPUInstanceTypes(),
+			"hostinger_gpu_os_templates":   dataSourceHostingerGPUOSTemplates(),
 		},
 		ConfigureContextFunc: providerConfigure,
 	}

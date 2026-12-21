@@ -33,6 +33,7 @@ resource "hostinger_vps" "web" {
 | `hostinger_vps_ssh_key` | Add an SSH key to a VPS |
 | `hostinger_vps_firewall` | Manage a firewall with accept rules |
 | `hostinger_vps_firewall_activation` | Activate a firewall on a VPS and sync rule changes |
+| `hostinger_gpu_instance` | Run an hourly-billed GPU instance |
 
 ---
 
@@ -43,4 +44,7 @@ resource "hostinger_vps" "web" {
 | `hostinger_vps_templates` | List all available OS templates |
 | `hostinger_vps_data_centers` | List all available data centers |
 | `hostinger_vps_plans` | List all available VPS plans |
+| `hostinger_gpu_pools` | List all available GPU pools |
+| `hostinger_gpu_instance_types` | List the instance types a GPU pool offers |
+| `hostinger_gpu_os_templates` | List the OS templates available for a GPU instance type |
 
